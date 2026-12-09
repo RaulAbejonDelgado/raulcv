@@ -1,58 +1,202 @@
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="utf-8">
-  <title>Raul Abejon Delgado CV</title>
-  <!--<base href="/">-->
-
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Raul Abejon, Raul Abejon Delgado, Raul github, Raul Abejon github, Raul Abejon Delgado github, Raul Abejon raul.abejon.delgado@gmail.com Rail Abejon Delgado raul.abejon.delgado@gmail.com">
-  <meta name="keywords" content="Raul Abejon,
-             Raul Abejon Delgado,
-             Raul github, 
-             Raul Abejon github, 
-             Raul Abejon Delgado github, 
-             Raul Abejon raul.abejon.delgado@gmail.com,
-             Raul Abejon Delgado raul.abejon.delgado@gmail.com,
-             raul.abejon.delgado@gmail.com,
-             ODOO,
-             odoo,
-             Java,
-             java,
-             python,
-             programador,
-             programacion,
-             desarrollador,
-             dessarollo,
-             desarrollo java,
-             desarrollo python,
-             ">
-  <meta name="google-site-verification" content="Y6rosf5U5CJKhEy9o6gqc0yU75Vg6an7os5TdQ2lZdk">
-  <meta name="author" content="Raul Abejon Delgado">
-
-  <!--<link rel="icon" type="image/x-icon" href="favicon.ico">-->
-  <!-- 3 Enlaces provinientes de portfolio-masonnry.html-->
-  <link rel="alternate" hreflang="es" href="https://raulabejondelgado.github.io/raulcv/#/home">
-  <link rel="icon" type="image/svg+xml" href="assets/img/urku-ico.svg">
-  <link rel="stylesheet" href="assets/css/aurora-pack.min.css">
-  <link rel="stylesheet" href="assets/css/aurora-theme-base.min.css">
-  <link rel="stylesheet" href="assets/css/urku.css">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-<link rel="stylesheet" href="styles.8cdeb36d58fcdc01a0ef.css"></head>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raúl Abejón Delgado — Programador · IA local &amp; desarrollo agéntico</title>
+<meta name="description" content="Raúl Abejón Delgado — Programador en Bilbao. Desarrollo web y servicios, fundador de Eurekatic OÜ, e investigación en IA local: motores de inferencia, cuantización y desarrollo agéntico.">
+<meta property="og:title" content="Raúl Abejón Delgado — Programador · IA local &amp; desarrollo agéntico">
+<meta property="og:description" content="Desarrollo web y servicios · Fundador de Eurekatic OÜ · IA local, optimización de motores de inferencia y desarrollo agéntico.">
+<meta property="og:type" content="profile">
+<style>
+  :root{
+    --ink:#1a2332; --muted:#5a6a7a; --accent:#0e6bab; --accent2:#0a4d78;
+    --bg:#f7f9fb; --card:#ffffff; --line:#e3e9ef;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;padding:44px 0 36px}
+  header h1{font-size:2rem;font-weight:700;letter-spacing:.3px}
+  header .role{margin-top:6px;font-size:1.08rem;opacity:.95}
+  header .meta{margin-top:14px;font-size:.92rem;opacity:.85}
+  header .links{margin-top:16px}
+  header .links a{display:inline-block;margin:0 14px 8px 0;color:#fff;text-decoration:none;
+    border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:6px 16px;font-size:.9rem}
+  header .links a:hover{background:rgba(255,255,255,.15)}
+  main{padding:34px 0 60px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:10px;
+          padding:26px 28px;margin-bottom:22px}
+  h2{font-size:1.18rem;color:var(--accent2);text-transform:uppercase;letter-spacing:1.2px;
+     margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+  h2 .ico{margin-right:8px}
+  p+p{margin-top:10px}
+  .tag{display:inline-block;background:#eaf3fa;color:var(--accent2);border-radius:999px;
+       padding:3px 12px;margin:0 6px 8px 0;font-size:.85rem}
+  .job{margin-bottom:18px}
+  .job:last-child{margin-bottom:0}
+  .job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
+  .job h3{font-size:1.02rem}
+  .job .when{color:var(--muted);font-size:.88rem;white-space:nowrap}
+  .job .org{color:var(--accent);font-size:.93rem;font-weight:600}
+  .job ul{margin:6px 0 0 20px}
+  .job li{margin-bottom:3px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:640px){.cols{grid-template-columns:1fr}}
+  ul.clean{list-style:none}
+  ul.clean li{margin-bottom:9px;padding-left:20px;position:relative}
+  ul.clean li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+  .edu{margin-bottom:10px}
+  .edu .when{color:var(--muted);font-size:.86rem}
+  footer{color:var(--muted);font-size:.85rem;text-align:center;padding:0 0 36px}
+  @media print{
+    body{background:#fff;font-size:12.5px}
+    header{background:var(--accent2);-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:26px 0}
+    section{border:none;padding:14px 0;margin-bottom:8px;border-radius:0}
+    header .links a{border:none;padding:0 12px 0 0}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:100%}
+  }
+</style>
+</head>
 <body>
-	<!--Directiva que invoca a un componente-->
-  <app-root></app-root>
-  <!-- 2 Enlaces provinientes de portfolio-masonnry.html-->
-  <script src="assets/js/svg4everybody.min.js"></script>
-  <script>svg4everybody();</script>
-  <script th:src="@{/js/jquery-3.3.1.min.js}"></script>
-  <script defer="" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+<header>
+  <div class="wrap">
+    <h1>Raúl Abejón Delgado</h1>
+    <div class="role">Programador · Desarrollo web y servicios · IA local &amp; desarrollo agéntico</div>
+    <div class="meta">Bilbao, País Vasco / Euskadi, España</div>
+    <div class="links">
+      <a href="mailto:drohne@gmail.com">drohne@gmail.com</a>
+      <a href="https://www.linkedin.com/in/raul-abejon-delgado-170513a5/">LinkedIn</a>
+      <a href="https://github.com/RaulAbejonDelgado">GitHub</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
 
-  <script defer="" src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
-  
-  <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"></script>
-  
-  <link href="https://fonts.googleapis.com/css?family=Roboto+Mono" rel="stylesheet">
-  
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css">
+<section>
+  <h2>Perfil</h2>
+  <p>Programador con más de una década de experiencia en el sector IT y más de 8 en desarrollo de
+  aplicaciones y servicios web. Actualmente desarrollo y mantengo aplicaciones y servicios con
+  REST, SOAP y PrimeFaces, middleware como Oracle Service Bus, y arquitectura en monolitos,
+  servicios y microservicios, con soluciones ERP sobre OpenErp/Odoo.</p>
+  <p>Fundador de <strong><a href="https://lafronteraartificial.com">La Frontera Artificial</a></strong>
+  (<a href="https://lafronteraartificial.com">lafronteraartificial.com</a> ·
+  <a href="https://lafronteraartificial.es">lafronteraartificial.es</a>): noticias, tutoriales,
+  podcast y hardware sobre <em>IA en casa</em> — todoproducido con IA local sobre hardware propio.</p>
+  <p>Mi compromiso con la tecnología se refleja en mi constante reciclaje y búsqueda de soluciones
+  eficientes y de alto rendimiento: en los últimos años, investigación e ingeniería de
+  <strong>IA local</strong> —optimización de motores de inferencia, cuantización y desarrollo
+  agéntico— sobre hardware propio.</p>
+</section>
 
+<section>
+  <h2>IA local &amp; desarrollo agéntico</h2>
+  <ul class="clean">
+    <li><strong>Desarrollo agéntico en todas sus fases:</strong> diseño y operación de un laboratorio
+      multi-agente (Drohne AI Lab) donde varios agentes de ingeniería colaboran bajo dirección
+      técnica central —investigación, experimentación controlada (protocolos A/B con criterios
+      predeclarados), benchmarking, promoción con rollback y documentación técnica reproducible.</li>
+    <li><strong>Optimización de motores de inferencia:</strong> trabajo a nivel de kernel sobre
+      llama.cpp (SYCL / Level Zero para GPUs Intel Arc); reducción de lanzamientos, fusión de
+      operaciones, decodificación especulativa (MTP), gestión de KV-cache y contextos de hasta
+      512K tokens.</li>
+    <li><strong>Cuantización y calidad por bit:</strong> experimentación con cuantizaciones GGUF
+      (IQ3_S, IQ4_NL, Q8…), abliteration de modelos, trade-offs calidad/rendimiento/memoria y
+      selección de modelos (familias Qwen) para despliegue local eficiente.</li>
+    <li><strong>IA local en producción:</strong> servicios de inferencia autoalojados (runtime propio
+      sobre GPUs Intel Arc B70/B65), orquestación de modelos y herramientas, y co-diseño
+      modelo↔hardware para maximizar rendimiento por vatio y por euro.</li>
+  </ul>
+</section>
 
-<script type="text/javascript" src="runtime.6afe30102d8fe7337431.js"></script><script type="text/javascript" src="polyfills.336de617df361cae8ac1.js"></script><script type="text/javascript" src="main.fa81745ae88dcd7ede37.js"></script></body></html>
+<section>
+  <h2>Experiencia</h2>
+
+  <div class="job">
+    <div class="top"><h3>Fundador — canal y proyectos de IA local</h3><span class="when">2025 – actualidad</span></div>
+    <div class="org"><a href="https://lafronteraartificial.com">La Frontera Artificial</a> · lafronteraartificial.com / lafronteraartificial.es</div>
+    <ul>
+      <li>Proyecto de contenidos sobre IA en casa: noticias, tutoriales, podcast y hardware,
+        íntegramente producido con IA local sobre GPUs propias.</li>
+      <li>Pipeline de producción audiovisual 100 % local: vídeo generativo (MiniMax H3 T2V/I2V),
+        TTS multilingüe (Kokoro), música (ComfyUI) y keyframes (Flux) sobre Intel Arc B65.</li>
+      <li>Investigación e ingeniería en IA: optimización de motores de inferencia (kernels,
+        cuantización, abliteration), desarrollo agéntico multi-agente y servicios de inferencia
+        local en producción.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="top"><h3>Programador senior</h3><span class="when">dic 2018 – actualidad</span></div>
+    <div class="org">Bilbomatica · Bilbao</div>
+    <ul>
+      <li>Desarrollo y mantenimiento de aplicaciones y servicios web.</li>
+      <li>Proyecto EPO (Agencia Europea de Patentes): nuevas funcionalidades para aplicaciones
+        internas (Java, REST/SOAP, PrimeFaces, Oracle Service Bus).</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="top"><h3>Programador (Odoo)</h3><span class="when">ago 2017 – may 2018</span></div>
+    <div class="org">Kernet · Erandio</div>
+    <ul><li>Desarrollo de módulos Odoo 8 (Python), migración de datos y maquetación de informes.</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="top"><h3>Programador OpenERP</h3><span class="when">abr 2017 – jul 2017</span></div>
+    <div class="org">Algios · Bilbao</div>
+    <ul><li>Desarrollo de módulos Odoo 8 (Python).</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="top"><h3>Técnico electrónico (prácticas)</h3><span class="when">mar 2016 – jul 2016</span></div>
+    <div class="org">Pcbox</div>
+    <ul><li>Mantenimiento informático y electrónica.</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="top"><h3>Freelance — reparación informática</h3><span class="when">ene 2010 – 2016</span></div>
+    <div class="org">SatPC Bilbao (autoempleado)</div>
+    <ul><li>Reparación de equipos informáticos y electrónica; atención a clientes.</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="top"><h3>Técnico informático</h3><span class="when">abr 2007 – oct 2011</span></div>
+    <div class="org">Beep · Bilbao</div>
+    <ul><li>Venta y reparación de equipos informáticos.</li></ul>
+  </div>
+</section>
+
+<section class="cols">
+  <div>
+    <h2>Formación</h2>
+    <div class="edu"><strong>Udemy</strong> — curso de ingeniería informática<div class="when">2024–2025</div></div>
+    <div class="edu"><strong>Ipartek</strong> — Android, desarrollo de apps móviles<div class="when">2019</div></div>
+    <div class="edu"><strong>Ipartek</strong> — Apps web (Java/JEE, Angular, Bootstrap, Hibernate, Spring, webservices)<div class="when">2018–2019</div></div>
+    <div class="edu"><strong>Konectia</strong> — Formación funcional y técnica en Odoo (ERP open source, 486 h)<div class="when">2016–2017</div></div>
+    <div class="edu"><strong>Centro Somorrostro</strong> — Sistemas de automatización industrial<div class="when">2014–2015</div></div>
+    <div class="edu"><strong>Incopia2</strong> — Técnico en electrónica SMD (40 h)<div class="when">2014</div></div>
+    <div class="edu"><strong>Mikeldi</strong> — Explotación y administración de sistemas informáticos<div class="when">2003–2005</div></div>
+    <div class="edu"><strong>Ibaiondo</strong> — Analista programador (419 h)<div class="when">2005</div></div>
+  </div>
+  <div>
+    <h2>Aptitudes</h2>
+    <span class="tag">Java / JEE</span><span class="tag">Spring</span><span class="tag">REST</span>
+    <span class="tag">SOAP</span><span class="tag">PrimeFaces</span><span class="tag">Oracle Service Bus</span>
+    <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span>
+    <span class="tag">Angular</span><span class="tag">Odoo / OpenERP</span>
+    <span class="tag">SYCL / Level Zero</span><span class="tag">llama.cpp</span>
+    <span class="tag">Cuantización GGUF</span><span class="tag">IA local</span>
+    <span class="tag">Desarrollo agéntico</span><span class="tag">GPUs Intel Arc</span>
+    <span class="tag">Microservicios</span><span class="tag">Git</span>
+    <h2 style="margin-top:22px">Idiomas</h2>
+    <p>Español — nativo<br>Euskera — profesional<br>Inglés — profesional</p>
+  </div>
+</section>
+
+<footer>Última actualización: diciembre de 2026 · <a href="https://raulabejondelgado.github.io/raulcv/">raulabejondelgado.github.io/raulcv</a></footer>
+</main>
+</body>
+</html>
